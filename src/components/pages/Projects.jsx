@@ -1,3 +1,4 @@
+
 function Projects() {
   const projects = [
     {
@@ -20,36 +21,34 @@ function Projects() {
   return (
     <section
       id="projects"
-      className="projects py-20  "
+      className="relative py-20 bg-[#080808] overflow-hidden"
     >
-      <div className=" max-w-6xl text-white-800 mx-auto px-4">
-        {/* Section Heading */}
-        <h2 className="project-heading text-3xl font-bold text-center mb-3">
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_left,rgba(255,255,255,0),transparent_40%),radial-gradient(circle_at_right,rgba(247,231,85,0),transparent_50%)]" />
+
+      <div className="relative z-10 max-w-6xl mx-auto px-6">
+        
+        <h2 className="text-center text-3xl md:text-4xl font-bold !text-yellow-400 mb-3">
           Projects
         </h2>
 
-        <p className="text-center text-gray-500 max-w-2xl mx-auto mb-14">
+        <p className="text-center text-gray-400 max-w-2xl mx-auto mb-14">
           Some of the projects I have built focusing on clean UI, scalability,
           and real-world problem solving.
         </p>
 
-        {/* Cards Grid */}
-        <div className="grid gap-8  sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
           {projects.map((p, index) => (
             <div
               key={index}
-              className="project-card  rounded-lg p-8 text-center shadow-sm transition-all duration-300"
+              className="bg-[#141414] rounded-xl p-8 text-center transition-all duration-300 hover:-translate-y-2 hover:shadow-[0_20px_35px_rgba(0,0,0,0.25)]"
             >
-             
-
-              <h3 className="text-title text-yellow-500 font-semibold mb-2">
+              <h3 className="text-lg font-semibold !text-blue-400 mb-2">
                 {p.title}
               </h3>
 
-              {/* Red underline like image */}
-              <div className="w-10  bg-red-500 mx-auto mb-4"></div>
+              <div className="w-10 h-0.5 bg-red-500 mx-auto mb-4" />
 
-              <p className="text-sm text-gray-600 leading-relaxed mb-6">
+              <p className="text-sm text-gray-500 leading-relaxed mb-6">
                 {p.desc}
               </p>
 
