@@ -16,7 +16,7 @@ const About = () => {
           <div className="shrink-0">
             <img
               src={profilPicture}
-              alt="my profile"
+              alt="Aditya Balaso Patil"
               className="w-40 h-40 md:w-48 md:h-48 rounded-full object-cover border border-white/10"
             />
           </div>
@@ -28,17 +28,39 @@ const About = () => {
 
             <p className="text-gray-500 leading-relaxed max-w-3xl">
               Hello, I am{" "}
-              <span className="text-yellow-500/70 font-medium">Aditya</span>, a
-              passionate Frontend Developer with strong expertise in modern web
-              technologies, capable of building responsive, user-friendly, and
-              efficient web applications. I recently completed my MCA and hold
-              an 11-month internship experience, where I gained hands-on
-              exposure to real-world projects and enhanced my problem-solving
-              and development skills. With a solid foundation in creating
-              clean, optimized, and scalable code, I am eager to contribute my
-              knowledge and continuously grow as a professional in the field of
-              web development.
+              <span className="text-yellow-500/70 font-medium">
+                Aditya Balaso Patil
+              </span>
+              , a MERN stack developer based in Mulshi, Pune, Maharashtra. I
+              build responsive, user-friendly web applications with React,
+              Next.js, Node.js, Express and MongoDB, with a focus on clean,
+              optimized and scalable code.
             </p>
+
+            <ul className="mt-6 space-y-2 text-gray-400 text-sm leading-relaxed">
+              <li>
+                <span className="text-yellow-500/70 font-medium">Education:</span>{" "}
+                MCA, DY Patil Agriculture and Technical University, Talsande
+                (2023–25, CGPA 7.87); BCS, The New College, Kolhapur
+                (2020–23, CGPA 8.39)
+              </li>
+              <li>
+                <span className="text-yellow-500/70 font-medium">Experience:</span>{" "}
+                Full Stack Developer Intern at Ishwarya BI Technologies Pvt
+                Ltd, with 11 months of hands-on internship experience on
+                real-world projects.
+              </li>
+              <li>
+                <span className="text-yellow-500/70 font-medium">Location:</span>{" "}
+                Mulshi, Pune, Maharashtra
+              </li>
+              <li>
+                <span className="text-yellow-500/70 font-medium">Phone:</span>{" "}
+                <a href="tel:+918149342322" className="hover:text-yellow-400 transition">
+                  +91 81493 42322
+                </a>
+              </li>
+            </ul>
           </div>
         </div>
       </div>

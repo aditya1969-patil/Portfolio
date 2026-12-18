@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Github, Linkedin, Mail } from "lucide-react";
 import { Link as ScrollLink } from "react-scroll";
 
-const roles = ["Frontend Developer", "Full Stack Developer"];
+const roles = ["MERN Stack Developer", "Frontend Developer", "Full Stack Developer"];
 
 const Hero = () => {
   const [text, setText] = useState("");
@@ -47,7 +47,7 @@ const Hero = () => {
         </div>
 
        <h1 className="relative z-20 text-4xl sm:text-5xl md:text-7xl font-bold mb-4 !text-amber-400">
-  Aditya
+  Aditya Balaso Patil
 </h1>
 
 
@@ -81,6 +81,14 @@ const Hero = () => {
               Contact Me
             </button>
           </ScrollLink>
+
+          <a
+            href="/resume.pdf"
+            download
+            className="px-8 py-3 text-xs tracking-widest uppercase rounded-lg bg-yellow-500/90 text-black font-semibold hover:bg-yellow-400 transition"
+          >
+            Download Resume
+          </a>
         </div>
 
         {/* Social Icons */}
