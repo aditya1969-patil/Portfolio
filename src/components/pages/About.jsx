@@ -1,5 +1,5 @@
 
-import profilPicture from "../../assets/profile_picture.png";
+import profilPicture from "../../assets/profile_picture.webp";
 
 const About = () => {
   return (
