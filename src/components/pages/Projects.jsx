@@ -79,7 +79,7 @@ function Projects() {
                     rel="noopener noreferrer"
                     className="text-sm font-medium text-yellow-400 hover:underline"
                   >
-                    Live Demo
+                    Visit Live Site
                   </a>
                 )}
                 {p.github && (

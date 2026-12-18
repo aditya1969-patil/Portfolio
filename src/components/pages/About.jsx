@@ -54,12 +54,6 @@ const About = () => {
                 <span className="text-yellow-500/70 font-medium">Location:</span>{" "}
                 Mulshi, Pune, Maharashtra
               </li>
-              <li>
-                <span className="text-yellow-500/70 font-medium">Phone:</span>{" "}
-                <a href="tel:+918149342322" className="hover:text-yellow-400 transition">
-                  +91 81493 42322
-                </a>
-              </li>
             </ul>
           </div>
         </div>
